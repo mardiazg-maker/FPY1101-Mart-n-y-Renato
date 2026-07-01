@@ -23,3 +23,6 @@ print("\n--- REPORTE ---")
 print("Temperaturas:", temperaturas)
 print("Promedio:", prom)
 print("Estado:", obtener_alerta(prom))
+
+
+#Probando el github
